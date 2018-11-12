@@ -9,3 +9,13 @@
 * Espresso macchiato
 * Cappuccino
 * Caffè latte
+
+## Kriteria hodnocené
+
+* Servírování
+* Prostředí
+* Barva
+* Vzhled
+* Aroma
+* Chuť
+* Celkový dojem
