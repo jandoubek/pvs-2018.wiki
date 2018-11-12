@@ -1,3 +1,3 @@
 # Coffeemates
 
-* [kriteria_hodnoceni]
+* [[kriteria_hodnoceni]]
