@@ -10,7 +10,7 @@
 * Cappuccino
 * Caffè latte
 
-## Kriteria hodnocené
+## Kriteria hodnotenia kávy
 
 * Servírování
 * Prostředí
